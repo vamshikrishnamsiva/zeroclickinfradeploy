@@ -1,5 +1,6 @@
-public/*
-private/*
+# Project-specific directories
+public/
+private/
 
 # Terraform local directory
 .terraform/
@@ -7,6 +8,7 @@ private/*
 # Terraform state files
 *.tfstate
 *.tfstate.*
+.terraform.tfstate.lock.info
 
 # Terraform execution plans
 tfplan
@@ -15,3 +17,20 @@ tfplan
 # Terraform crash logs
 crash.log
 crash.*.log
+
+# Terraform CLI configuration
+.terraformrc
+terraform.rc
+
+# Sensitive variable files
+secrets.tfvars
+*.secret.tfvars
+
+# Private keys
+*.pem
+*.ppk
+*.key
+
+# Environment secrets
+.env
+.env.*

@@ -1,2 +1,17 @@
 public/*
 private/*
+
+# Terraform local directory
+.terraform/
+
+# Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Terraform execution plans
+tfplan
+*.tfplan
+
+# Terraform crash logs
+crash.log
+crash.*.log

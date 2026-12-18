@@ -33,25 +33,3 @@ variable "az_use1a" {
 variable "az_use1b" {
   type = string
 }
-
-variable "ec2_instance_ami" {
-  type = string
-
-}
-
-variable "ec2_instance_type" {
-  type = string
-}
-
-variable "ec2_instance_volume_size" {
-  type = number
-}
-
-variable "key_pair" {
-  type = string
-}
-
-variable "allowed_ssh_cidr" {
-  type = string
-
-}

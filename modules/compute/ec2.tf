@@ -1,11 +1,11 @@
 
-resource "aws_instance" "app1" {
+resource "aws_instance" "app1a" {
   ami           = var.ec2_instance_ami
   instance_type = var.ec2_instance_type
   key_name      = var.key_pair
 
-  subnet_id                   = aws_subnet.public_1a.id
-  vpc_security_group_ids      = [aws_security_group.app1ab-sg.id]
+  subnet_id                   = var.subnet_public_1a_id
+  vpc_security_group_ids      = [var.app_sg_id]
   associate_public_ip_address = true
 
   root_block_device {

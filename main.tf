@@ -13,10 +13,25 @@ module "network" {
 
   az_use1a = var.az_use1a
   az_use1b = var.az_use1b
+}
 
+module "security" {
+  source = "./modules/security"
+
+  name_prefix      = local.name_prefix
+  allowed_ssh_cidr = var.allowed_ssh_cidr
+
+  vpc_id = module.network.vpc_id
+}
+module "compute" {
+  source = "./modules/compute"
+
+  name_prefix              = local.name_prefix
   key_pair                 = var.key_pair
   ec2_instance_ami         = var.ec2_instance_ami
   ec2_instance_type        = var.ec2_instance_type
   ec2_instance_volume_size = var.ec2_instance_volume_size
-  allowed_ssh_cidr         = var.allowed_ssh_cidr
+  subnet_public_1a_id      = module.network.subnet_public_1a
+
+  app_sg_id = module.security.app1ab-sg
 }

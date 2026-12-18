@@ -32,6 +32,11 @@ module "compute" {
   ec2_instance_type        = var.ec2_instance_type
   ec2_instance_volume_size = var.ec2_instance_volume_size
   subnet_public_1a_id      = module.network.subnet_public_1a
+  subnet_public_1b_id      = module.network.subnet_public_1b
+  subnet_private_1a_id     = module.network.subnet_private_1a
+  subnet_private_1b_id     = module.network.subnet_private_1b
 
-  app_sg_id = module.security.app1ab-sg
+
+  private_1ab-sg_id  = module.security.private_1ab-sg
+  bastion_host_sg_id = module.security.bastion_host-sg
 }

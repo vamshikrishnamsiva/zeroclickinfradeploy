@@ -1,5 +1,5 @@
-resource "aws_security_group" "app1ab-sg" {
-  name   = "${var.name_prefix}-app-sg"
+resource "aws_security_group" "bastion_host-sg" {
+  name   = "${var.name_prefix}-bastion_host-sg"
   vpc_id = var.vpc_id
 
   # ## SSH
@@ -28,6 +28,16 @@ resource "aws_security_group" "app1ab-sg" {
   #   cidr_blocks = ["0.0.0.0/0"]
   # }
   tags = {
-    Name = "${var.name_prefix}-app-sg"
+    Name = "${var.name_prefix}-bastion_host-sg"
   }
+}
+
+resource "aws_security_group" "private_1ab-sg" {
+  name   = "${var.name_prefix}-private_1ab-sg"
+  vpc_id = var.vpc_id
+
+  tags = {
+    Name = "${var.name_prefix}-private_1ab-sg"
+  }
+
 }

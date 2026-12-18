@@ -13,4 +13,10 @@ module "network" {
 
   az_use1a = var.az_use1a
   az_use1b = var.az_use1b
+
+  key_pair                 = var.key_pair
+  ec2_instance_ami         = var.ec2_instance_ami
+  ec2_instance_type        = var.ec2_instance_type
+  ec2_instance_volume_size = var.ec2_instance_volume_size
+  allowed_ssh_cidr         = var.allowed_ssh_cidr
 }

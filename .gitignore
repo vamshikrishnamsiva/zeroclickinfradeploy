@@ -30,6 +30,7 @@ secrets.tfvars
 *.pem
 *.ppk
 *.key
+keys/*
 
 # Environment secrets
 .env

@@ -15,5 +15,5 @@ ec2_instance_ami         = "ami-0864a011ed449f3f0"
 ec2_instance_type        = "t3.micro"
 ec2_instance_volume_size = 8
 
-key_pair         = "bastionhost01"
-allowed_ssh_cidr = "" # replace with ur ip
+key_pair = "bastionhost01"
+# allowed_ssh_cidr = "" # replace with ur ip

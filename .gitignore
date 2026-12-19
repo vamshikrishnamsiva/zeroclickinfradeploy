@@ -22,9 +22,10 @@ crash.*.log
 .terraformrc
 terraform.rc
 
-# Sensitive variable files
-secrets.tfvars
+# Sensitive Terraform variable files
+secret.auto.tfvars
 *.secret.tfvars
+*.secret.auto.tfvars
 
 # Private keys
 *.pem

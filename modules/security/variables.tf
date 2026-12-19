@@ -2,7 +2,8 @@ variable "name_prefix" {
   type = string
 }
 variable "allowed_ssh_cidr" {
-  type = string
+  type      = string
+  sensitive = true
 
 }
 

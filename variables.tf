@@ -66,6 +66,7 @@ variable "key_pair" {
 }
 
 variable "allowed_ssh_cidr" {
-  type = string
+  type      = string
+  sensitive = true
 
 }

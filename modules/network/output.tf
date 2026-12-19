@@ -19,3 +19,12 @@ output "subnet_private_1a" {
 output "subnet_private_1b" {
   value = aws_subnet.private_1b.id
 }
+
+
+output "nat_public_1b_id" {
+  value = aws_nat_gateway.nat_public_1b.id
+}
+
+output "nat_public_1b_public_ip" {
+  value = aws_nat_gateway.nat_public_1b.public_ip
+}

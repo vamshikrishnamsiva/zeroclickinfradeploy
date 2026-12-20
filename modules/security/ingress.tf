@@ -33,3 +33,24 @@ resource "aws_vpc_security_group_ingress_rule" "App_ssh" {
     Name = "${var.name_prefix}-app-ingress-ssh"
   }
 }
+
+
+# ALB INGRESS
+resource "aws_vpc_security_group_ingress_rule" "alb_http" {
+  security_group_id = aws_security_group.alb_sg.id
+  description       = "Allow HTTP from Internet"
+
+  cidr_ipv4   = "0.0.0.0/0"
+  from_port   = 80
+  to_port     = 80
+  ip_protocol = "tcp"
+}
+
+resource "aws_vpc_security_group_ingress_rule" "private_http_alb" {
+  security_group_id            = aws_security_group.private_1ab-sg.id
+  referenced_security_group_id = aws_security_group.alb_sg.id
+
+  from_port   = 80
+  to_port     = 80
+  ip_protocol = "tcp"
+}

@@ -41,3 +41,13 @@ resource "aws_security_group" "private_1ab-sg" {
   }
 
 }
+
+# ALB SG
+resource "aws_security_group" "alb_sg" {
+  name   = "${var.name_prefix}-alb-sg"
+  vpc_id = var.vpc_id
+
+  tags = {
+    Name = "${var.name_prefix}-alb-sg"
+  }
+}

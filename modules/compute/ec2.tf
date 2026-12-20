@@ -39,6 +39,16 @@ resource "aws_instance" "app1a" {
       Name = "${var.name_prefix}-app1a-ebs"
     }
   }
+
+  user_data_base64            = base64gzip(file("${path.root}/scripts/userdata.sh"))
+  user_data_replace_on_change = true
+
+  metadata_options {
+    http_endpoint               = "enabled"
+    http_tokens                 = "required"
+    http_put_response_hop_limit = 1
+    instance_metadata_tags      = "enabled"
+  }
   tags = {
     Name = "${var.name_prefix}-app1a"
   }
@@ -62,6 +72,16 @@ resource "aws_instance" "app1b" {
     tags = {
       Name = "${var.name_prefix}-app1b-ebs"
     }
+  }
+
+  user_data_base64            = base64gzip(file("${path.root}/scripts/userdata.sh"))
+  user_data_replace_on_change = true
+
+  metadata_options {
+    http_endpoint               = "enabled"
+    http_tokens                 = "required"
+    http_put_response_hop_limit = 1
+    instance_metadata_tags      = "enabled"
   }
   tags = {
     Name = "${var.name_prefix}-app1b"

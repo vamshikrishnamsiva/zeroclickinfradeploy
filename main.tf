@@ -20,14 +20,14 @@ module "security" {
 
   name_prefix      = local.name_prefix
   allowed_ssh_cidr = var.allowed_ssh_cidr
-
-  vpc_id = module.network.vpc_id
+  vpc_id           = module.network.vpc_id
 }
 module "compute" {
   source = "./modules/compute"
 
   name_prefix              = local.name_prefix
   key_pair                 = var.key_pair
+  vpc_id                   = module.network.vpc_id
   ec2_instance_ami         = var.ec2_instance_ami
   ec2_instance_type        = var.ec2_instance_type
   ec2_instance_volume_size = var.ec2_instance_volume_size
@@ -39,4 +39,7 @@ module "compute" {
 
   private_1ab-sg_id  = module.security.private_1ab-sg
   bastion_host_sg_id = module.security.bastion_host-sg
+
+  alb_sg_id = module.security.alb_sg_id
+
 }

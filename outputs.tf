@@ -17,3 +17,11 @@ output "nat_public_1b_id" {
 output "nat_public_1b_public_ip" {
   value = module.network.nat_public_1b_public_ip
 }
+
+output "alb_dns_name" {
+  value = module.compute.alb_dns_name
+}
+
+output "app_url" {
+  value = "http://${module.compute.alb_dns_name}"
+}

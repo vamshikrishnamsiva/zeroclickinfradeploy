@@ -1,6 +1,11 @@
 variable "name_prefix" {
   type = string
 }
+
+variable "vpc_id" {
+  type = string
+}
+
 variable "ec2_instance_ami" {
   type = string
 
@@ -43,5 +48,9 @@ variable "bastion_host_sg_id" {
 }
 
 variable "private_1ab-sg_id" {
+  type = string
+}
+
+variable "alb_sg_id" {
   type = string
 }

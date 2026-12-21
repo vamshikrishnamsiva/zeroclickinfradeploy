@@ -1,5 +1,4 @@
 # Project-specific directories
-public/
 private/
 
 # Terraform local directory

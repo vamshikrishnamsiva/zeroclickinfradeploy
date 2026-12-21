@@ -2,8 +2,15 @@
 
 Automated, modular AWS infrastructure provisioned with **Terraform** featuring a multi-AZ VPC, public Application Load Balancer (ALB), private EC2 application instances, a Bastion host, and a Zonal NAT Gateway.
 
+<p align="center">
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/VPC-Multi--AZ-blue?style=for-the-badge&logo=amazon-vpc&logoColor=white" alt="VPC" />
+  <img src="https://img.shields.io/badge/ALB-Layer_7-orange?style=for-the-badge&logo=awselasticloadbalancing&logoColor=white" alt="ALB" />
+  <img src="https://img.shields.io/badge/Amazon_EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white" alt="EC2" />
+  <img src="https://img.shields.io/badge/Apache_HTTP-D22128?style=for-the-badge&logo=apache&logoColor=white" alt="Apache HTTP" />
+  <img src="https://img.shields.io/badge/Status-In_Progress-success?style=for-the-badge" alt="Status" />
+</p>
 ---
-
 ## Live Demo
 
 ![ZeroClickInfraDeploy Demo](public/zeroclickinfra01.gif)

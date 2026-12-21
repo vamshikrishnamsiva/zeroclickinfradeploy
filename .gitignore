@@ -36,3 +36,6 @@ keys/*
 # Environment secrets
 .env
 .env.*
+
+#ASON
+.github/*
